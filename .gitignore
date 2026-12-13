@@ -1,0 +1,17 @@
+# uv / Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 数据与产物:体积大、可重新生成,不入库
+data/
+checkpoints/
+runs/
+*.pt
+*.pth
+
+# macOS
+.DS_Store
