@@ -60,13 +60,19 @@
 
 ## Layout & entrypoints
 
-- `notebooks/` — Jupyter experiments. `notes/` — Markdown notes. `scripts/` — runnable `.py`
-  scripts. `data/` — datasets, gitignored and created on demand.
+- `notebooks/chNN/` — Jupyter experiments grouped by chapter (`ch00` = environment setup,
+  `ch01` = tensors, ...). `notes/` — Markdown notes. `scripts/` — runnable `.py` scripts.
+  `data/` — datasets, gitignored and created on demand.
 - There is no Python package (`uv init --bare`): this is a flat learning repo, so scripts run by
   path (`uv run scripts/check_env.py`) and nothing is importable as `pytorch_learning`.
-- Files are numbered by topic to keep order stable (`01_tensors.ipynb`, `02_training_loop.py`).
+- Name files by topic/chapter so the order stays stable: `notes/00_setup_environment.md`,
+  `notebooks/ch00/pytorch_mac_env.ipynb`.
 - `scripts/check_env.py` is the smoke test for a fresh environment: torch version plus device
   selection with CPU fallback.
+- Notebooks are executed with their outputs kept in the file (ch00 was executed in place) — the
+  outputs are part of the notes.
+- Generated artifacts land in `checkpoints/` and `data/`; both are gitignored, so save model
+  weights there, never in the repo root.
 
 ## Verify commands
 

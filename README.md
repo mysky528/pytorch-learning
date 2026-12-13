@@ -10,10 +10,11 @@
 
 | 目录 | 放什么 |
 | --- | --- |
-| `notebooks/` | Jupyter notebook 实验 |
-| `notes/` | Markdown 笔记 |
+| `notebooks/chNN/` | 按章节存放的 Jupyter notebook(`ch00` = 环境自检) |
+| `notes/` | Markdown 笔记(按序号命名) |
 | `scripts/` | 可直接运行的 `.py` 脚本 |
 | `data/` | 数据集(已 gitignore,不入库) |
+| `checkpoints/` | 模型权重(已 gitignore,不入库) |
 
 建议按主题给文件加序号前缀,例如 `01_tensors.ipynb`、`02_training_loop.py`,保证顺序稳定。
 
